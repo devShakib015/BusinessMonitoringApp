@@ -4,7 +4,6 @@
 
 **A point-of-sale application for small shops.** Free, offline, and yours to download.
 
-[![Tests](https://github.com/devShakib015/BusinessMonitoringApp/actions/workflows/tests.yml/badge.svg)](https://github.com/devShakib015/BusinessMonitoringApp/actions/workflows/tests.yml)
 [![Release](https://github.com/devShakib015/BusinessMonitoringApp/actions/workflows/release.yml/badge.svg)](https://github.com/devShakib015/BusinessMonitoringApp/actions/workflows/release.yml)
 [![License: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
